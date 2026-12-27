@@ -2,7 +2,7 @@
 
 I am a final-year industrial engineering student at Izmir University of Economics. I have worked on production processes at MAN Türkiye and AUMA, and on company valuations at OYAK Yatırım.
 
-**I am looking for a company partner for my graduation project in supply chain.** Write to me at [berkanhosgull@outlook.com](mailto:berkanhosgull@outlook.com) or on [LinkedIn](https://www.linkedin.com/in/berkanhosgul/).
+You can reach me at [berkanhosgull@outlook.com](mailto:berkanhosgull@outlook.com) or on [LinkedIn](https://www.linkedin.com/in/berkanhosgul/).
 
 ## Experience
 
