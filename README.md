@@ -25,16 +25,41 @@ Analysed more than 20 workflow steps and contributed to 3 process improvements.
 
 <br clear="right">
 
-## Project
+## Projects
 
-<a href="https://aziz-berkan-culture-clash.netlify.app/"><img src="images/culture-clash.jpg" alt="Culture Clash: a question about Ayran with two answers, Turkey and Spain" width="340" align="right"></a>
+<a href="https://github.com/berkanhosgul/agentic-fmcg"><img src="images/agentic-fmcg.jpg" alt="Demo of the planning agent: a late promotion message, the new forecast and the recommended order"></a>
 
-**[Culture Clash](https://github.com/berkanhosgul/Culture_clash_upschool_AzizBerkanHosgul)**<br>
-A browser quiz about daily life, food and manners in Türkiye and Spain. It has 42 questions in three levels.
+**[Agentic AI for FMCG demand and inventory](https://github.com/berkanhosgul/agentic-fmcg)**<br>
+A planning agent for the day the plan breaks. It forecasts again, costs the options and recommends an order. A person approves it.
 
-I built it with AI-supported development in the Upschool Future Talent Program. [Play it here](https://aziz-berkan-culture-clash.netlify.app/).
+On real detergent sales, forecast error was **22% and 19% lower** than a promotion rule, in two groups of 20 products. The stock saving held in one group and not in the other.
 
-<br clear="right">
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/berkanhosgul/demand-forecasting-studio"><img src="images/demand.jpg" alt="Demand Forecasting Studio: chart of actual and forecast demand"></a>
+<h3><a href="https://github.com/berkanhosgul/demand-forecasting-studio">Demand Forecasting Studio</a></h3>
+<p>Upload a sales file and get a tested forecast.</p>
+<p><b>13% to 29% less error</b> than a naive forecast on Turkish card spending, in five of five test periods.</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/berkanhosgul/inventory-network-optimizer"><img src="images/inventory.jpg" alt="Inventory and Distribution Optimizer: map of the best warehouse locations"></a>
+<h3><a href="https://github.com/berkanhosgul/inventory-network-optimizer">Inventory and Distribution Optimizer</a></h3>
+<p>Finds how much stock each product needs and where the warehouses should stand.</p>
+<p><b>17% to 43% less stock</b> at the same fill rate on real store sales, compared with three weeks of stock for every item.</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/berkanhosgul/supply-chain-resilience"><img src="images/resilience.jpg" alt="Supply Chain Resilience Lab: chart of risk against spend"></a>
+<h3><a href="https://github.com/berkanhosgul/supply-chain-resilience">Supply Chain Resilience Lab</a></h3>
+<p>Finds the bought items that can stop the most products.</p>
+<p>In <b>23 of 26 real supply chains</b>, an item with under 5% of the spend can stop at least half of the product value.</p>
+</td>
+</tr>
+</table>
+
+Also: [Culture Clash](https://github.com/berkanhosgul/Culture_clash_upschool_AzizBerkanHosgul), a quiz game about Türkiye and Spain. [Play it here](https://aziz-berkan-culture-clash.netlify.app/).
+
+I write the code together with AI tools and check it with automated tests.
 
 ## Education and programs
 
