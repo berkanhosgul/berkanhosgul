@@ -27,6 +27,15 @@ Analysed more than 20 workflow steps and contributed to 3 process improvements.
 
 ## Projects
 
+Four tools for one planning cycle in consumer goods. Each page shows the problem, the data, the results and the limits.
+
+| Question | Project | Result on real data |
+|---|---|---|
+| What will we sell? | [Demand Forecasting Studio](https://github.com/berkanhosgul/demand-forecasting-studio) | 11% and 19% less error than the best simple method |
+| How much stock is enough? | [Inventory and Distribution Optimizer](https://github.com/berkanhosgul/inventory-network-optimizer) | 9% to 13% less stock when it follows that forecast |
+| Which small item can stop us? | [Supply Chain Resilience Lab](https://github.com/berkanhosgul/supply-chain-resilience) | A quarter of the budget covers 71% of the risk |
+| Who reacts when the plan breaks? | [Agentic AI for FMCG](https://github.com/berkanhosgul/agentic-fmcg), my graduation project | 22% and 19% less error than a promotion rule |
+
 <a href="https://github.com/berkanhosgul/agentic-fmcg"><img src="images/agentic-fmcg.jpg" alt="Demo of the planning agent: a late promotion message, the new forecast and the recommended order"></a>
 
 **[Agentic AI for FMCG demand and inventory](https://github.com/berkanhosgul/agentic-fmcg)**<br>
